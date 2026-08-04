@@ -1,0 +1,438 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сочи 2026 — куда съездить 13–18 августа</title>
+<style>
+:root{
+  --bg:#f6f4ef; --bg2:#fffdf9; --card:#ffffff; --ink:#1d2430; --ink2:#5d6875; --ink3:#8d96a3;
+  --line:#e6e2d9; --accent:#0f766e; --accent-soft:#d7efec; --warm:#c2571f; --warm-soft:#fdeade;
+  --sea:#1f6feb; --shadow:0 1px 2px rgba(20,25,35,.05),0 8px 24px -12px rgba(20,25,35,.18);
+  --r:16px; --on-accent:#fff; --on-warm:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#12151a; --bg2:#171b21; --card:#1b2027; --ink:#e9edf2; --ink2:#a3aebc; --ink3:#77828f;
+    --line:#2a313a; --accent:#4fd1c5; --accent-soft:#123c39; --warm:#f2914e; --warm-soft:#3a2416;
+    --sea:#5aa2ff; --on-accent:#08211f; --on-warm:#2a1508; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.7); }
+}
+:root[data-theme=light]{ --bg:#f6f4ef; --bg2:#fffdf9; --card:#fff; --ink:#1d2430; --ink2:#5d6875; --ink3:#8d96a3;
+  --line:#e6e2d9; --accent:#0f766e; --accent-soft:#d7efec; --warm:#c2571f; --warm-soft:#fdeade; --sea:#1f6feb; --on-accent:#fff; --on-warm:#fff;
+  --shadow:0 1px 2px rgba(20,25,35,.05),0 8px 24px -12px rgba(20,25,35,.18); }
+:root[data-theme=dark]{ --bg:#12151a; --bg2:#171b21; --card:#1b2027; --ink:#e9edf2; --ink2:#a3aebc; --ink3:#77828f;
+  --line:#2a313a; --accent:#4fd1c5; --accent-soft:#123c39; --warm:#f2914e; --warm-soft:#3a2416; --sea:#5aa2ff;
+  --on-accent:#08211f; --on-warm:#2a1508;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px -14px rgba(0,0,0,.7); }
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:var(--sea)}
+
+/* ---------- header ---------- */
+header{background:linear-gradient(160deg,var(--accent-soft),var(--bg2) 65%);border-bottom:1px solid var(--line)}
+.hero{padding:34px 0 26px;display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;justify-content:space-between}
+h1{margin:0 0 6px;font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.02em}
+.sub{margin:0;color:var(--ink2);max-width:56ch;font-size:15px}
+.hero-stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:96px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:24px;line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:12px;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em}
+.progress{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:14px}
+.progress i{display:block;height:100%;background:var(--accent);width:0;transition:width .4s ease}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding:12px 0}
+.ctl-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ctl-row + .ctl-row{margin-top:9px}
+.lab{font-size:12px;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em;margin-right:2px;flex:0 0 auto}
+input[type=search],select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);
+  border:1px solid var(--line);border-radius:10px;padding:8px 12px;outline:none}
+input[type=search]{min-width:220px;flex:1 1 240px;max-width:340px}
+input[type=search]:focus,select:focus{border-color:var(--accent)}
+.chip{font:inherit;font-size:13.5px;cursor:pointer;background:var(--card);color:var(--ink2);
+  border:1px solid var(--line);border-radius:99px;padding:6px 13px;transition:.15s;white-space:nowrap}
+.chip:hover{color:var(--ink);border-color:var(--ink3)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.chip.warm[aria-pressed=true]{background:var(--warm);border-color:var(--warm);color:var(--on-warm)}
+.btn{font:inherit;font-size:13.5px;cursor:pointer;background:transparent;color:var(--ink2);
+  border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.btn:hover{color:var(--ink);border-color:var(--ink3)}
+.spacer{flex:1 1 auto}
+
+/* ---------- grid ---------- */
+.count{margin:20px 0 12px;color:var(--ink3);font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(20,25,35,.06),0 18px 36px -18px rgba(20,25,35,.3)}
+.card.done{opacity:.62}
+.card.done .ph{filter:grayscale(.75)}
+.ph{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,var(--accent-soft),var(--warm-soft));
+  display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .noimg{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:0 18px}
+.ph .noimg span{font-size:40px;line-height:1;opacity:.75}
+.ph .noimg b{font-size:14px;font-weight:600;color:var(--ink2);letter-spacing:.01em}
+.badges{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+.b{font-size:11.5px;font-weight:600;letter-spacing:.01em;padding:4px 9px;border-radius:99px;
+  background:rgba(12,16,22,.72);color:#fff;backdrop-filter:blur(4px)}
+.b.time{background:rgba(15,118,110,.9)}
+.b.abk{background:rgba(194,87,31,.92)}
+.ribbon{position:absolute;right:10px;top:10px;display:flex;gap:6px}
+.mark{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;font-size:16px;line-height:34px;
+  background:rgba(255,255,255,.9);color:#28303c;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:.15s;padding:0}
+.mark:hover{transform:scale(1.08)}
+.mark[aria-pressed=true].vis{background:#0f766e;color:#fff}
+.mark[aria-pressed=true].want{background:#c2571f;color:#fff}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card h3{margin:0;font-size:17.5px;line-height:1.25;letter-spacing:-.01em}
+.meta{font-size:12.5px;color:var(--ink3);display:flex;gap:8px;flex-wrap:wrap}
+.meta span{white-space:nowrap}
+.meta span+span::before{content:"·";margin-right:8px;color:var(--line)}
+.desc{margin:0;font-size:14px;color:var(--ink2);line-height:1.5}
+.tip{margin:0;font-size:13px;background:var(--warm-soft);color:var(--ink);border-radius:10px;padding:9px 11px;line-height:1.45}
+.tip b{color:var(--warm)}
+.tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11.5px;color:var(--ink3);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.foot{margin-top:auto;padding-top:11px;border-top:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.foot select{font-size:12.5px;padding:5px 8px;border-radius:8px}
+.maplink{font-size:13px;text-decoration:none;color:var(--sea);font-weight:600;margin-left:auto}
+.maplink:hover{text-decoration:underline}
+
+/* ---------- plan ---------- */
+.plan{scroll-margin-top:150px;background:var(--bg2);border-top:1px solid var(--line);padding:30px 0 44px;margin-top:10px}
+.plan h2{margin:0 0 4px;font-size:22px;letter-spacing:-.02em}
+.plan .hint{margin:0 0 18px;color:var(--ink3);font-size:13.5px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+@media (max-width:1080px){.days{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.days{grid-template-columns:repeat(2,1fr)}}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;min-height:120px}
+.day h4{margin:0 0 3px;font-size:15px}
+.day .dow{font-size:12px;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em}
+.day ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.day li{font-size:13.5px;line-height:1.35;display:flex;gap:7px;align-items:flex-start}
+.day li em{font-style:normal;color:var(--ink3);font-size:12px;display:block}
+.day li button{background:none;border:none;color:var(--ink3);cursor:pointer;padding:0 2px;font-size:14px;line-height:1}
+.day li button:hover{color:var(--warm)}
+.day .empty{color:var(--ink3);font-size:13px;margin-top:8px}
+
+/* ---------- notes ---------- */
+.notes{border-top:1px solid var(--line);background:var(--bg);padding:28px 0 60px}
+.notes h2{font-size:19px;margin:0 0 12px;letter-spacing:-.01em}
+.notecols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.note h5{margin:0 0 7px;font-size:14px;letter-spacing:.01em}
+.note p,.note li{font-size:13.5px;color:var(--ink2);margin:0 0 6px;line-height:1.5}
+.note ul{margin:0;padding-left:18px}
+footer{color:var(--ink3);font-size:12.5px;padding:0 0 40px;text-align:center}
+
+@media (max-width:760px){
+  .controls{position:static}
+  .ctl-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .ctl-row::-webkit-scrollbar{display:none}
+  .ctl-row > *{flex:0 0 auto}
+  .ctl-row div[id$="-chips"]{flex-wrap:nowrap}
+  input[type=search]{flex:0 0 190px;min-width:190px;max-width:190px}
+  .spacer{display:none}
+}
+@media (max-width:640px){
+  .hero{padding:24px 0 20px}
+  .stat{min-width:76px;padding:8px 11px}.stat b{font-size:20px}
+  .grid{grid-template-columns:1fr}
+  input[type=search]{max-width:none}
+}
+@media print{
+  .controls,.grid,.count,header .hero-stats,.notes{display:none}
+  .plan{border:none}
+  body{background:#fff}
+}
+</style>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Сочи, Красная Поляна и 100 км вокруг</h1>
+      <p class="sub">Поездка 13–18 августа 2026. Всё, куда реально доехать на машине максимум за полтора часа.
+      Отмечайте <b>«были»</b> и <b>«хотим»</b> — отметки сохраняются в браузере и переносятся между устройствами через экспорт.</p>
+      <div class="progress"><i id="bar"></i></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b id="s-total">0</b><span>всего мест</span></div>
+      <div class="stat"><b id="s-visited">0</b><span>были</span></div>
+      <div class="stat"><b id="s-want">0</b><span>хотим</span></div>
+      <div class="stat"><b id="s-plan">0</b><span>в плане</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="ctl-row">
+      <input type="search" id="q" placeholder="Поиск: водопад, пещера, Адлер…" autocomplete="off">
+      <span class="lab">В пути</span>
+      <div id="time-chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+      <div class="spacer"></div>
+      <select id="sort">
+        <option value="min">Сначала ближние</option>
+        <option value="min-desc">Сначала дальние</option>
+        <option value="name">По алфавиту</option>
+      </select>
+      <button class="btn" id="theme">Тема</button>
+    </div>
+    <div class="ctl-row">
+      <span class="lab">Тема</span>
+      <div id="tag-chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+    <div class="ctl-row">
+      <span class="lab">Статус</span>
+      <div id="status-chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+      <div class="spacer"></div>
+      <button class="btn" id="export">↓ Сохранить отметки</button>
+      <button class="btn" id="import">↑ Загрузить</button>
+      <button class="btn" id="reset">Сбросить</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="plan">
+  <div class="wrap">
+    <h2>План поездки</h2>
+    <p class="hint">Назначайте места на дни прямо в карточках — здесь собирается расписание. Страницу можно распечатать (Ctrl+P): в печать попадёт только план.</p>
+    <div class="days" id="days"></div>
+  </div>
+</section>
+
+<section class="notes">
+  <div class="wrap">
+    <h2>Что полезно знать про август</h2>
+    <div class="notecols">
+      <div class="note">
+        <h5>Погода и режим дня</h5>
+        <p>Днём +28…+32 °C и высокая влажность. Пик жары 12:00–16:00 — планируйте на это время море, пещеры, океанариум или обед.</p>
+        <p>Природные маршруты — с утра до 11:00 либо после 17:00. В горах на 2000 м +10…+16 °C и ветер: ветровка обязательна даже в жару.</p>
+      </div>
+      <div class="note">
+        <h5>Дорога и пробки</h5>
+        <ul>
+          <li>Времена в карточках — ориентир по свободной дороге. В августе в час пик добавляйте 30–50 %.</li>
+          <li>Худшее время на трассе вдоль моря — 10:00–12:00 и 17:00–20:00.</li>
+          <li>В Красную Поляну идёт скоростная дорога-дублёр, она платная участками, но экономит время.</li>
+          <li>Парковки у Розы Хутор и Олимпийского парка платные, ~200–300 ₽/час.</li>
+        </ul>
+      </div>
+      <div class="note">
+        <h5>Вода в августе</h5>
+        <p>Реки мелеют: часть водопадов к середине августа сильно теряет в напоре. Самые надёжные по воде — Ореховский, Менделиха, Поликаря и каньон Псахо.</p>
+        <p>Море +25…+27 °C. После сильных ливней в горах вода у берега мутнеет на 1–2 дня.</p>
+      </div>
+      <div class="note">
+        <h5>Абхазия</h5>
+        <p>Въезд по внутреннему паспорту РФ, детям — свидетельство о рождении. Нужна абхазская страховка на машину (покупается сразу за границей).</p>
+        <p>Очередь на КПП «Псоу» летом от 1 до 3 часов. Выезжать имеет смысл до 7 утра, возвращаться после 20:00.</p>
+      </div>
+      <div class="note">
+        <h5>С детьми — беспроигрышное</h5>
+        <p>Сочи Парк, океанариум, обезьяний питомник, вольерный комплекс на Лауре, форелевое хозяйство, Змейковские водопады, Менделиха, Скайпарк (просто мост).</p>
+      </div>
+      <div class="note">
+        <h5>Как поделиться отметками с семьёй</h5>
+        <p>Отметки хранятся в браузере устройства. Кнопка «Сохранить отметки» скачивает файл — перешлите его родным, они нажмут «Загрузить», и списки совпадут.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Времена в пути и цены — ориентировочные, на лето 2026. Перед выездом проверяйте режим работы и погоду в горах.<br>
+Фотографии — Википедия и Wikimedia Commons (свободные лицензии). Там, где подходящего свободного фото не нашлось, стоит значок.</footer>
+
+<script>
+const DATA = [{"id":"dendrarium","name":"Сочинский дендрарий","area":"Центр Сочи","tags":["park","nature"],"min":15,"km":5,"hours":"2–3 ч","price":"~400 ₽","desc":"Главный парк города: 1800 видов растений, канатка на верхнюю террасу, павлины, вилла «Надежда» 1892 года.","tip":"Поднимитесь на канатке наверх и спускайтесь пешком вниз — так меньше подъёма. В августе идите к открытию (9:00) или после 17:00.","img":"img/dendrarium.webp"},{"id":"riviera","name":"Парк «Ривьера»","area":"Центр Сочи","tags":["park","kids"],"min":10,"km":2,"hours":"2–4 ч","price":"вход free, аттракционы платно","desc":"Старейший парк Сочи (1898): аттракционы, Поляна дружбы с магнолиями, дельфинарий, океанариум, зелёный театр.","tip":"Вечером тут максимум народа. Аттракционы — по единой карте, выгоднее брать пакет.","img":"img/riviera.webp"},{"id":"winter-theatre","name":"Зимний театр","area":"Центр Сочи","tags":["culture"],"min":10,"km":3,"hours":"30–60 мин","price":"снаружи free","desc":"Колоннада 1938 года с 88 колоннами — самая узнаваемая сталинская архитектура города.","tip":"Красиво снимать на закате. Рядом Театральная площадь и поющие фонтаны.","img":"img/winter-theatre.webp"},{"id":"morvokzal","name":"Морской вокзал","area":"Центр Сочи","tags":["culture","sea"],"min":10,"km":3,"hours":"1 ч","price":"free","desc":"Шпиль 1955 года, порт с яхтами, кадры из «Бриллиантовой руки». Рядом — променад и рестораны.","tip":"Отсюда уходят морские прогулки на 1 ч — недорогой способ увидеть город с воды.","img":"img/morvokzal.webp"},{"id":"mikhail-cathedral","name":"Собор Михаила Архангела","area":"Центр Сочи","tags":["culture"],"min":10,"km":3,"hours":"30 мин","price":"free","desc":"Первый православный храм Черноморского округа (1891), белоснежный, в тихом сквере.","tip":"Женщинам — платок и юбка/палантин, на входе есть бесплатные.","img":"img/mikhail-cathedral.webp"},{"id":"art-museum","name":"Художественный музей Сочи","area":"Центр Сочи","tags":["culture"],"min":10,"km":3,"hours":"1–1,5 ч","price":"~300 ₽","desc":"Классицистическое здание Жолтовского, коллекция русского искусства XIX–XX вв. и хорошие временные выставки.","tip":"Отличный запасной план на дождливый день, а он в августе бывает.","img":"img/art-museum.webp"},{"id":"ostrovsky","name":"Музей Николая Островского","area":"Центр Сочи","tags":["culture"],"min":10,"km":3,"hours":"1 ч","price":"~300 ₽","desc":"Дом-музей автора «Как закалялась сталь» с сохранённой обстановкой 1930-х и литературной экспозицией.","tip":"Компактно и с хорошими экскурсоводами — детям школьного возраста заходит.","img":"img/ostrovsky.webp"},{"id":"fountains","name":"Поющие фонтаны на Театральной площади","area":"Центр Сочи","tags":["kids","culture"],"min":10,"km":3,"hours":"40 мин","price":"free","desc":"Светомузыкальное шоу фонтанов у Зимнего театра, каждый вечер в сезон.","tip":"Начало обычно с наступлением темноты (в августе ~20:30). Приходите за 20 минут — места на бортиках разбирают.","img":"img/fountains.webp"},{"id":"stalin-dacha","name":"Дача Сталина «Зелёная роща»","area":"Хоста / Мацеста","tags":["culture"],"min":25,"km":12,"hours":"1–1,5 ч","price":"~500 ₽","desc":"Зелёный дом 1937 года в лесу над Мацестой: подлинные интерьеры, кабинет, восковая фигура вождя.","tip":"Только с экскурсией, группы каждые 30–40 минут. Парковка у санатория «Зелёная роща».","img":"img/stalin-dacha.webp"},{"id":"matsesta-tea","name":"Мацестинская чайная фабрика и плантации","area":"Мацеста","tags":["food","nature"],"min":35,"km":18,"hours":"2 ч","price":"экскурсия + чаепитие ~1500 ₽","desc":"Самые северные в мире чайные плантации: прогулка по рядам куста, экскурсия по фабрике, дегустация краснодарского чая с вареньем.","tip":"Бронируйте чаепитие заранее — в августе слоты разбирают за пару дней. Отличный сувенир домой.","img":"img/matsesta-tea.webp"},{"id":"akhun","name":"Гора Ахун и Смотровая башня","area":"Хоста","tags":["nature","view"],"min":35,"km":20,"hours":"1,5–2 ч","price":"~200 ₽ башня","desc":"663 м, романская башня 1936 года и панорама от Абхазии до Лоо. Лучшая обзорная точка Сочи.","tip":"Серпантин узкий, 11 км — не для укачивающихся. Едьте утром: к обеду вершину часто затягивает дымкой.","img":"img/akhun.webp"},{"id":"agura","name":"Агурские водопады","area":"Хоста","tags":["nature","hike"],"min":30,"km":18,"hours":"3–4 ч","price":"~300 ₽","desc":"Каскад из трёх водопадов в ущелье реки Агура, тропа вдоль воды с мостиками, Орлиные скалы неподалёку.","tip":"В августе воды мало — нижний водопад может быть тонкой струйкой. Зато прохладно в тени ущелья. Обувь с протектором обязательна.","img":"img/agura.webp"},{"id":"orlinye","name":"Орлиные скалы","area":"Хоста","tags":["nature","view","hike"],"min":35,"km":20,"hours":"2–3 ч","price":"~300 ₽","desc":"Белые известняковые обрывы 380 м над Агурой, статуя Прометея и обрыв с видом на Ахун.","tip":"Подъём от Старой Мацесты — короче, но круче. С детьми лучше от Спутника.","img":"img/orlinye.webp"},{"id":"tiso-samshit","name":"Тисо-самшитовая роща","area":"Хоста","tags":["nature","park"],"min":30,"km":22,"hours":"1,5–4 ч","price":"~300 ₽","desc":"Реликтовый лес возрастом в миллионы лет, часть объекта ЮНЕСКО. Маршруты от 1,6 км (асфальт) до 11 км с каньоном Чёртовы ворота.","tip":"Малое кольцо проходимо даже с коляской. Самшит частично погиб от огнёвки — но тис и лианы впечатляют по-прежнему.","img":"img/tiso-samshit.webp"},{"id":"vorontsov-cave","name":"Воронцовские пещеры","area":"Хостинский р-н","tags":["nature"],"min":55,"km":35,"hours":"3–4 ч с дорогой","price":"~500 ₽","desc":"Крупнейшая пещерная система Краснодарского края: залы со сталактитами, стоянка первобытного человека, оборудованный маршрут 400 м.","tip":"Внутри +12 °C круглый год — берите кофту, даже если снаружи +30. Спасение от жары.","img":"img/vorontsov-cave.webp"},{"id":"zmeykovsky","name":"Змейковские водопады","area":"Измайловка","tags":["nature","hike"],"min":40,"km":22,"hours":"2 ч","price":"~200 ₽","desc":"Пять водопадов на реке Дикарке в шаговой доступности друг от друга, с купелями.","tip":"Самый «семейный» вариант водопадов: тропа короткая и пологая, есть кафе и купание.","img":"img/zmeykovsky.webp"},{"id":"orekhovsky","name":"Ореховский водопад","area":"Ореховка","tags":["nature"],"min":45,"km":25,"hours":"2 ч","price":"free","desc":"27-метровый водопад на реке Безуменка, один из самых высоких в окрестностях Сочи, с большой чашей внизу.","tip":"Один из немногих, где в августе ещё можно окунуться. Спуск по лестнице от парковки — 10 минут.","img":"img/orekhovsky.webp"},{"id":"navalishino","name":"Навалишинское ущелье","area":"Красная Воля","tags":["nature","hike"],"min":50,"km":30,"hours":"2–3 ч","price":"~200 ₽","desc":"Каньон реки Восточная Хоста с отвесными стенами до 50 м, ванны с бирюзовой водой, мало туристов.","tip":"Часто совмещают с Воронцовскими пещерами — они в 15 минутах. Дорога местами грунтовая.","img":"img/navalishino.webp"},{"id":"psakho","name":"Каньон Псахо (Мокрый и Сухой)","area":"Галицыно","tags":["nature","hike"],"min":50,"km":30,"hours":"2–3 ч","price":"~300 ₽","desc":"Самшитовый каньон с изумрудными ваннами, где реально купаться, и «сухая» часть с гигантскими валунами.","tip":"Один из лучших вариантов в жару. Возьмите купальники и тапки для камней.","img":"img/psakho.webp"},{"id":"akhshtyr-cave","name":"Ахштырская пещера","area":"Адлерский р-н","tags":["nature","culture"],"min":55,"km":40,"hours":"1,5 ч","price":"~300 ₽","desc":"Стоянка неандертальцев возрастом до 350 тыс. лет над каньоном Мзымты, с площадкой-балконом над рекой.","tip":"Совмещается со Скайпарком и форелевым хозяйством — всё в одном радиусе.","img":"img/akhshtyr-cave.webp"},{"id":"belye-skaly","name":"Белые скалы и каньон Мзымты","area":"Ахштырь","tags":["nature","view"],"min":55,"km":40,"hours":"2 ч","price":"free","desc":"Известняковый каньон с бирюзовой Мзымтой внизу и смотровыми над обрывом.","tip":"Подъезд по грунтовке; на низкой машине последние метры лучше пройти пешком.","img":"img/belye-skaly.webp"},{"id":"dzykhra","name":"Дзыхринское ущелье","area":"Казачий Брод","tags":["nature","hike"],"min":55,"km":38,"hours":"2 ч","price":"~200 ₽","desc":"Узкий каньон с водопадом и природными ваннами, рядом с трассой на Красную Поляну.","tip":"Хорошая «добавка» по дороге в горы, если выехали рано.","img":"img/dzykhra.webp"},{"id":"drakon","name":"Водопад Пасть Дракона (Глубокий Яр)","area":"Каменка / Ахштырь","tags":["nature","hike"],"min":60,"km":42,"hours":"2–3 ч","price":"free","desc":"41-метровая струя, бьющая из скального грота прямо в чашу — самый эффектный водопад окрестностей Адлера.","tip":"Идти 1,5 км по руслу ручья — ноги промокнут гарантированно. Сандалии/аквашузы, не кроссовки.","img":"img/drakon.webp"},{"id":"skypark","name":"Скайпарк AJ Hackett","area":"Казачий Брод","tags":["extreme","view"],"min":50,"km":38,"hours":"2–4 ч","price":"вход ~1500 ₽, аттракционы отдельно","desc":"Самый длинный подвесной пешеходный мост России (439 м) на высоте 207 м, банджи 207 и 69 м, качели SochiSwing, зиплайн.","tip":"Просто пройти по мосту — уже впечатление; прыгать необязательно. Билеты дешевле онлайн заранее.","img":"img/skypark.webp"},{"id":"olympic-park","name":"Олимпийский парк","area":"Адлер / Сириус","tags":["culture","kids","sea"],"min":45,"km":35,"hours":"3–5 ч","price":"free, велопрокат ~500 ₽","desc":"Стадион «Фишт», Ледовый дворец, поющий фонтан-чаша с Олимпийским огнём, набережная и трасса Формулы-1.","tip":"Пешком парк огромный — берите велосипеды или электросамокаты. Шоу фонтанов вечером, около 20:30–21:00.","img":"img/olympic-park.webp"},{"id":"sochi-park","name":"Сочи Парк","area":"Адлер / Сириус","tags":["kids","extreme"],"min":45,"km":35,"hours":"целый день","price":"~2900 ₽ взрослый","desc":"Первый в России тематический парк: «Квантовый скачок», «Змей Горыныч», дельфинарий, шоу и русские сказки.","tip":"Приезжайте к открытию и идите сразу на дальние горки — очереди растут к обеду. Билет действует весь день, можно выйти и вернуться.","img":"img/sochi-park.webp"},{"id":"autodrom","name":"Сочи Автодром","area":"Адлер / Сириус","tags":["extreme","culture"],"min":45,"km":35,"hours":"1–2 ч","price":"экскурсия/картинг от 1500 ₽","desc":"Трасса Формулы-1 внутри Олимпийского парка: экскурсии по пит-лейну, картинг, заезды на спорткаре с инструктором.","tip":"Проверьте календарь — во время гоночных уик-эндов доступ ограничен, зато интереснее.","img":"img/autodrom.webp"},{"id":"oceanarium","name":"Океанариум Sochi Discovery World","area":"Адлерский р-н, Курортный городок","tags":["kids"],"min":50,"km":37,"hours":"1,5–2 ч","price":"~1200 ₽","desc":"Крупнейший океанариум юга России: 30 залов, тоннель с акулами, кормление рыб при зрителях.","tip":"Идеальный план на дождь или пекло. Рядом — Курортный городок с кафе.","img":"img/oceanarium.webp"},{"id":"yuzhnye-kultury","name":"Парк «Южные культуры»","area":"Адлер","tags":["park","nature"],"min":50,"km":38,"hours":"1,5–2 ч","price":"~300 ₽","desc":"Парк 1910 года в английском стиле: пруды с лебедями, бамбуковая роща, сакуры, гигантские секвойи.","tip":"Тише и тенистее Дендрария, народу меньше. Рядом Имеретинская набережная — логично объединить.","img":"img/yuzhnye-kultury.webp"},{"id":"primates","name":"Обезьяний питомник (НИИ приматологии)","area":"Весёлое","tags":["kids","nature"],"min":60,"km":45,"hours":"1,5 ч","price":"~600 ₽","desc":"Тот самый питомник с космическими обезьянами: несколько тысяч приматов, экскурсия и кормление.","tip":"Корм покупайте на входе, свой давать нельзя. Утром обезьяны активнее.","emoji":"🐒"},{"id":"forel","name":"Форелевое хозяйство «Адлер»","area":"Казачий Брод","tags":["food","kids"],"min":55,"km":40,"hours":"1,5–2 ч","price":"экскурсия ~300 ₽ + рыбалка","desc":"Крупнейшее форелевое хозяйство России: пруды с рыбой, рыбалка без лицензии, свою рыбу тут же пожарят.","tip":"Совмещайте со Скайпарком — 5 минут друг от друга. Обед из своей форели — главный аттракцион для детей.","emoji":"🐟"},{"id":"moya-rossiya","name":"Этнопарк «Моя Россия»","area":"Красная Поляна","tags":["culture","kids"],"min":65,"km":58,"hours":"2 ч","price":"~600 ₽","desc":"11 павильонов-подворий регионов России в миниатюре, ремесленные мастерские, рестораны национальной кухни.","tip":"Логично зайти по пути на канатки Красной Поляны — прямо у нижней станции.","emoji":"🏘️"},{"id":"krasnaya-polyana","name":"Курорт «Красная Поляна» (Горки Город)","area":"Красная Поляна, 540–2200 м","tags":["mountains","view","kids"],"min":70,"km":60,"hours":"полдня","price":"канатка ~2500 ₽","desc":"Курорт с набережной в альпийском стиле, канаткой на 2200 м, верёвочными парками и панорамой Главного Кавказского хребта.","tip":"На 2200 м даже в августе +10…+15 °C и ветер — берите ветровки и кроссовки, не шлёпки.","img":"img/krasnaya-polyana.webp"},{"id":"roza-khutor","name":"Роза Хутор","area":"Красная Поляна, 560–2320 м","tags":["mountains","view","kids"],"min":75,"km":65,"hours":"целый день","price":"канатка 2500–3500 ₽","desc":"Главный горный курорт: набережная Мзымты, три уровня канаток, Роза Пик 2320 м, олимпийская деревня, фермы и рестораны.","tip":"Один день лучше отдать целиком именно сюда. Билет на канатку берите комбинированный до Роза Пик.","img":"img/roza-khutor.webp"},{"id":"roza-peak","name":"Роза Пик, 2320 м","area":"Роза Хутор","tags":["mountains","view"],"min":75,"km":65,"hours":"3–4 ч","price":"входит в канатку","desc":"Высшая доступная точка курорта: смотровые площадки, качели над обрывом, вид на хребет Аибга и границу с Абхазией.","tip":"Погода наверху меняется за полчаса. Смотрите веб-камеры курорта утром перед выездом — в облаке смысла подниматься нет.","img":"img/roza-peak.webp"},{"id":"mendeliha","name":"Парк водопадов «Менделиха»","area":"Роза Хутор, 1500 м","tags":["nature","hike","view"],"min":75,"km":65,"hours":"3–4 ч","price":"~1200 ₽ + канатка","desc":"Семь водопадов на горной тропе с настилами и мостами, маршруты 1,5 / 3 / 5 км на высоте 1500 м.","tip":"Лучший горный трек для семьи: тропа оборудована, есть короткий вариант. Август — идеальное время, тропа сухая.","emoji":"💦"},{"id":"gazprom-laura","name":"Курорт «Газпром» — Лаура и Альпика","area":"Эсто-Садок","tags":["mountains","view","kids"],"min":70,"km":60,"hours":"полдня","price":"канатка ~2200 ₽","desc":"Самый спокойный из трёх курортов: панорамная канатка, верёвочные парки, зиплайны, ферма и мини-зоопарк.","tip":"Народу заметно меньше, чем на Розе Хутор, при похожих видах. Хороший выбор на выходные.","img":"img/gazprom-laura.webp"},{"id":"volier","name":"Вольерный комплекс Кавказского заповедника","area":"Лаура, Эсто-Садок","tags":["kids","nature"],"min":75,"km":62,"hours":"1,5–2 ч","price":"~500 ₽","desc":"Зубры, олени, серны, рыси, шакалы и леопарды в больших вольерах в горном лесу — реабилитационный центр заповедника.","tip":"Обязательный пункт, если едете на Лауру с детьми. Кормление зверей по расписанию — уточните на входе.","emoji":"🦬"},{"id":"polikarya","name":"Водопад Поликаря («Штаны»)","area":"Красная Поляна","tags":["nature","hike"],"min":80,"km":62,"hours":"3–4 ч","price":"канатка + ~300 ₽","desc":"Самый высокий водопад региона — около 70 м, двумя струями, откуда и прозвище.","tip":"От верхней станции канатки «Красной Поляны» пешком около часа по тропе с приличным перепадом.","img":"img/polikarya.webp"},{"id":"khmelevskie","name":"Хмелёвские озёра","area":"Красная Поляна, 1750 м","tags":["nature","view","hike"],"min":95,"km":70,"hours":"полдня","price":"джип-тур от 2500 ₽","desc":"Четыре ледниковых озера на альпийском плато с видом на Ачишхо и Аибгу — открыточные альпийские луга.","tip":"На своей легковой не подняться, дорога только для внедорожников. Берите джиппинг из Красной Поляны.","img":"img/khmelevskie.webp"},{"id":"achipsinskaya","name":"Ачипсинская крепость","area":"Эсто-Садок","tags":["culture","hike"],"min":75,"km":62,"hours":"1,5 ч","price":"free","desc":"Руины византийской крепости VII–X веков над слиянием Мзымты и Ачипсе, в лесу.","tip":"Указателей мало, тропа круто идёт вверх — заранее скачайте трек в офлайн-карты.","emoji":"🏯"},{"id":"greek-gorge","name":"Греческое ущелье и водопад «Братья»","area":"Красная Поляна","tags":["nature","hike"],"min":75,"km":62,"hours":"2 ч","price":"~300 ₽","desc":"Короткая тропа по ущелью с деревянными настилами к двум симметричным водопадам прямо в посёлке.","tip":"Отличный «догуляй» вариант на вечер, когда спустились с канатки и остался час.","emoji":"💧"},{"id":"kavkazsky-zapovednik","name":"Кавказский биосферный заповедник","area":"Красная Поляна и выше","tags":["nature","hike"],"min":80,"km":65,"hours":"от полудня","price":"пропуск ~300 ₽/чел","desc":"Объект ЮНЕСКО: альпийские луга, зубры, маршруты на Бзерпинский карниз и хребет Ачишхо.","tip":"Нужен пропуск, оформляется онлайн или на кордоне. Для однодневки лучше подходят маршруты от Лауры.","img":"img/kavkazsky-zapovednik.webp"},{"id":"volkonsky-dolmen","name":"Волконский дольмен","area":"Волконка, Лазаревский р-н","tags":["culture","nature"],"min":60,"km":45,"hours":"1,5 ч","price":"~200 ₽","desc":"Единственный в мире монолитный дольмен — вырублен целиком в скале около 4 тысяч лет назад.","tip":"Тропа короткая и лёгкая, по пути сероводородный источник. Совмещается с поездкой в Лазаревское.","img":"img/volkonsky-dolmen.webp"},{"id":"33-vodopada","name":"33 водопада","area":"Большой Кичмай, Лазаревский р-н","tags":["nature","kids"],"min":90,"km":68,"hours":"полдня","price":"~500 ₽, чаще в составе экскурсии","desc":"Каскад из 33 ступеней на ручье Джегош с настилами и лестницами, купели, рядом адыгейское подворье.","tip":"Последние километры — брод на ГАЗ-66, на своей машине не доехать: паркуйтесь и пересаживайтесь на местный транспорт.","img":"img/33-vodopada.webp"},{"id":"mamedovo","name":"Мамедово ущелье","area":"Мамедова Щель","tags":["nature","hike"],"min":80,"km":60,"hours":"3 ч","price":"~300 ₽","desc":"Каньон реки Куапсе: гроты, водопады, «ванна молодости», участок с почти отвесными стенами.","tip":"Маршрут вдоль воды, местами вброд. Летом здесь заметно прохладнее, чем на побережье.","img":"img/mamedovo.webp"},{"id":"svirskoe","name":"Свирское ущелье","area":"Лазаревское","tags":["nature","hike"],"min":85,"km":62,"hours":"2–3 ч","price":"~300 ₽","desc":"Ущелье реки Свирки с водопадом Слёзы Дракона и купальнями, тропа около 2 км от Лазаревского.","tip":"Совмещается с пляжным днём в Лазаревском — ущелье прямо у посёлка.","img":"img/svirskoe.webp"},{"id":"berendeevo","name":"Берендеево царство","area":"Ольгинка / Лазаревский р-н","tags":["nature","kids"],"min":80,"km":58,"hours":"2–3 ч","price":"~300 ₽","desc":"Каскад из семи водопадов на реке Куапсе, главный — 27-метровый, с озером Красавица и деревянными сказочными фигурами.","tip":"Тропа с указателями и перилами, самый «детский» из ущельных маршрутов.","img":"img/berendeevo.webp"},{"id":"ashe","name":"Водопады Псыдах и Шапсуг (аул Ашe)","area":"Аше, Лазаревский р-н","tags":["nature","culture"],"min":95,"km":72,"hours":"полдня","price":"~400 ₽","desc":"Два водопада в долине реки Аше, шапсугское село, дольмены и «поляна смерти» — тропа с этнографией.","tip":"Часто продают в составе джип-тура; на своей машине доедете до поляны, дальше пешком.","img":"img/ashe.webp"},{"id":"tulip-tree","name":"Тюльпановое дерево","area":"Головинка","tags":["nature","culture"],"min":80,"km":58,"hours":"40 мин","price":"free","desc":"Лириодендрон высотой 35 м и обхватом 5 м, посаженный, по легенде, генералом Раевским в 1840-х.","tip":"Быстрая остановка по дороге в Лазаревское — прямо у трассы, парковка рядом.","img":"img/tulip-tree.webp"},{"id":"solokhaul","name":"Солохаул — родина русского чая","area":"Солохаул","tags":["food","nature","view"],"min":70,"km":45,"hours":"полдня","price":"музей + чаепитие ~1000 ₽","desc":"Дом-музей Иуды Кошмана, где в 1901 году впервые в России вырастили чай, плантации и вид на долину Шахе.","tip":"Дорога — красивый горный серпантин, но узкий. Рядом водопад Ажек и подвесной мост.","img":"img/solokhaul.webp"},{"id":"dagomys","name":"Дагомысские чайные домики","area":"Уч-Дере, Дагомыс","tags":["food","culture"],"min":35,"km":20,"hours":"2 ч","price":"чаепитие от 1200 ₽","desc":"Резные терема 1970-х, где принимали Тэтчер и Кастро: чаепитие с самоваром, вареньем и блинами, плантации вокруг.","tip":"Бронировать заранее. Порции огромные — идите голодными, это фактически обед.","img":"img/dagomys.webp"},{"id":"troice-georgievsky","name":"Троице-Георгиевский монастырь","area":"Лесное, Адлерский р-н","tags":["culture","nature"],"min":50,"km":30,"hours":"1,5 ч","price":"free","desc":"Женский монастырь в горах с ярко расписанными храмами, мозаиками и садом — очень фотогеничное место.","tip":"По пути к Воронцовским пещерам. Дресс-код соблюдают строго.","img":"img/troice-georgievsky.webp"},{"id":"kudepsta-stone","name":"Кудепстинский культовый камень","area":"Кудепста","tags":["culture","nature"],"min":45,"km":30,"hours":"40 мин","price":"free","desc":"Мегалит бронзового века с высеченными «креслами» в лесу над рекой Кудепстой.","tip":"Мало кто знает — почти всегда пусто. Короткая тропа от дороги.","img":"img/kudepsta-stone.webp"},{"id":"myskhako-vidny","name":"Мыс Видный","area":"Хоста","tags":["sea","nature"],"min":30,"km":20,"hours":"1,5 ч","price":"free","desc":"Скалистый мыс над морем с санаторным парком, пальмами и отличным видом вдоль побережья на закате.","tip":"Хорошая точка для вечерней прогулки после жаркого дня.","img":"img/myskhako-vidny.webp"},{"id":"imereti-embankment","name":"Имеретинская набережная","area":"Сириус","tags":["sea","kids"],"min":50,"km":38,"hours":"2–3 ч","price":"free","desc":"Самая длинная и просторная набережная региона: велодорожки, чистые пляжи, орнитологический парк рядом.","tip":"Лучшее место для велопрогулки всей семьёй. Пляжи галечные — берите тапки.","emoji":"🚴"},{"id":"amphibius","name":"Аквапарк «Амфибиус»","area":"Адлер","tags":["kids","extreme"],"min":50,"km":37,"hours":"полдня","price":"~2000 ₽","desc":"Крупнейший открытый аквапарк Адлера: 20 горок, волновой бассейн, детская зона.","tip":"Приезжайте к открытию — после 12:00 очереди на горки по 15 минут.","emoji":"🛝"},{"id":"mayak-aquapark","name":"Аквапарк «Маяк»","area":"Центр Сочи","tags":["kids","sea"],"min":10,"km":3,"hours":"полдня","price":"~1800 ₽","desc":"Аквапарк прямо на набережной в центре: горки, бассейны и выход на пляж.","tip":"Удобно, если не хочется никуда ехать: можно совместить с морем и центром.","emoji":"🏊"},{"id":"sochi-lighthouse","name":"Сочинский маяк и Платановая аллея","area":"Центр Сочи","tags":["culture","sea"],"min":10,"km":3,"hours":"1 ч","price":"free","desc":"Действующий маяк конца XIX века — одно из старейших сооружений города, и тенистая аллея платанов на Курортном проспекте.","tip":"Внутрь маяка не пускают, но снаружи — классический сочинский кадр.","img":"img/sochi-lighthouse.webp"},{"id":"akhtsu","name":"Ущелье Ах-Цу и Пасека","area":"Трасса на Красную Поляну","tags":["nature","food","view"],"min":60,"km":50,"hours":"1 ч","price":"free / мёд","desc":"Самый живописный участок старой дороги в горы: смотровые над каньоном Мзымты, пасеки с дегустацией горного мёда.","tip":"Остановка по дороге на Красную Поляну — старая дорога идёт параллельно новой трассе, крюк небольшой.","img":"img/akhtsu.webp"},{"id":"gagra","name":"Гагра (Абхазия)","area":"Абхазия","tags":["abkhazia","sea","culture"],"min":110,"km":65,"hours":"целый день","price":"страховка + бензин","desc":"Колоннада, приморский парк с пальмами, замок принца Ольденбургского, ресторан «Гагрипш» и тёплое чистое море.","tip":"Нужен загранпаспорт или внутренний паспорт РФ (свидетельство о рождении на детей). Граница летом — от 1 до 3 часов: выезжайте до 7 утра. Обязательна абхазская страховка на авто.","img":"img/gagra.webp"},{"id":"ritsa","name":"Озеро Рица","area":"Абхазия","tags":["abkhazia","nature","view"],"min":180,"km":110,"hours":"целый день","price":"экопропуск ~700 ₽","desc":"Горное озеро на 950 м среди отвесных склонов, по дороге — Голубое озеро, Юпшарский каньон и водопад Девичьи слёзы.","tip":"Формально выходит за полтора часа, но это самая красивая поездка в округе. Только на весь день и с ранним стартом.","img":"img/ritsa.webp"},{"id":"noviy-afon","name":"Новый Афон и Новоафонская пещера","area":"Абхазия","tags":["abkhazia","nature","culture"],"min":170,"km":110,"hours":"целый день","price":"пещера ~700 ₽","desc":"Гигантская карстовая пещера с подземной узкоколейкой, монастырь XIX века, водопад и приморский парк с лебедями.","tip":"В пещере +11 °C — обязательно кофта. Билеты на сеанс лучше брать сразу по приезде.","img":"img/noviy-afon.webp"},{"id":"pitsunda","name":"Пицунда","area":"Абхазия","tags":["abkhazia","sea","nature"],"min":130,"km":80,"hours":"целый день","price":"—","desc":"Реликтовая сосновая роща у самого моря, самая прозрачная вода побережья и храм X века с органом.","tip":"Море тут заметно чище сочинского. Совмещается с Гагрой в одну поездку.","img":"img/pitsunda.webp"},{"id":"kiselev-rock","name":"Скала Киселёва","area":"Туапсе","tags":["nature","sea","view"],"min":140,"km":110,"hours":"полдня","price":"free","desc":"Отвесная 46-метровая стена над морем, где снимали «Бриллиантовую руку», с тропой по берегу от Туапсе.","tip":"Идти по берегу около 40 минут от посёлка Кадош. Купаться у скалы можно, но галька крупная.","img":"img/kiselev-rock.webp"},{"id":"tuapse","name":"Туапсе и Дельфин-парк Небуг","area":"Туапсе","tags":["sea","kids","culture"],"min":135,"km":105,"hours":"целый день","price":"аквапарк ~1800 ₽","desc":"Портовый город с набережной и музеем Киселёва, рядом Небуг с аквапарком «Дельфин» и дельфинарием.","tip":"Крайняя точка «полутора часов» — в пик сезона по трассе А-147 может выйти и 2,5 часа. Только с ранним выездом.","img":"img/tuapse.webp"},{"id":"indyuk","name":"Гора Индюк","area":"Туапсинский р-н","tags":["nature","hike","view"],"min":150,"km":115,"hours":"целый день","price":"free","desc":"859 м, скальные останцы вулканического происхождения и круговая панорама на хребты и море.","tip":"Настоящий поход на 5–6 часов с ощутимым набором высоты. Для семьи — только если дети уже ходят в горы.","img":"img/indyuk.webp"}];
+const TAGS = {nature:"Природа",mountains:"Горы",park:"Парки и сады",culture:"Культура",sea:"Море",
+  kids:"Детям",extreme:"Экстрим",food:"Гастро",abkhazia:"Абхазия",hike:"Треккинг",view:"Виды"};
+const TIMES = [[45,"до 45 мин"],[70,"до 1:10"],[95,"до 1:35"],[999,"все"]];
+const DAYS = [["13","13 авг","четверг"],["14","14 авг","пятница"],["15","15 авг","суббота"],
+  ["16","16 авг","воскресенье"],["17","17 авг","понедельник"],["18","18 авг","вторник"]];
+const KEY = "sochi-aug-2026";
+
+let st = {visited:{}, want:{}, day:{}};
+try{ st = Object.assign(st, JSON.parse(localStorage.getItem(KEY)||"{}")); }catch(e){}
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+
+let f = {time:999, tags:new Set(), status:"all", q:"", sort:"min"};
+
+const el = (t,c,h) => { const n=document.createElement(t); if(c)n.className=c; if(h!=null)n.innerHTML=h; return n; };
+const fmtMin = m => m<60 ? m+" мин" : (m/60|0)+" ч"+(m%60?" "+(m%60)+" мин":"");
+
+/* ---- filter chips ---- */
+function chip(parent,label,active,onClick,cls){
+  const b = el("button", "chip"+(cls?" "+cls:""), label);
+  b.setAttribute("aria-pressed", active);
+  b.onclick = () => { onClick(b); render(); };
+  parent.appendChild(b); return b;
+}
+const tc = document.getElementById("time-chips");
+TIMES.forEach(([v,l]) => chip(tc, l, f.time===v, () => {
+  f.time=v; [...tc.children].forEach(c=>c.setAttribute("aria-pressed", c.textContent===l));
+}));
+const gc = document.getElementById("tag-chips");
+Object.entries(TAGS).forEach(([k,l]) => chip(gc, l, false, b => {
+  f.tags.has(k) ? f.tags.delete(k) : f.tags.add(k);
+  b.setAttribute("aria-pressed", f.tags.has(k));
+}));
+const sc = document.getElementById("status-chips");
+[["all","Все"],["new","Ещё не были"],["visited","Где были"],["want","Хотим поехать"],["plan","В плане"]]
+.forEach(([v,l]) => chip(sc, l, f.status===v, () => {
+  f.status=v; [...sc.children].forEach(c=>c.setAttribute("aria-pressed", c.textContent===l));
+}, v==="want"?"warm":""));
+
+document.getElementById("q").oninput = e => { f.q = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById("sort").onchange = e => { f.sort = e.target.value; render(); };
+
+/* ---- theme ---- */
+document.getElementById("theme").onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme")
+    || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.setAttribute("data-theme", cur==="dark"?"light":"dark");
+};
+
+/* ---- card ---- */
+function card(it){
+  const c = el("div","card"+(st.visited[it.id]?" done":""));
+  const ph = el("div","ph");
+  if(it.img){ const im = el("img"); im.loading="lazy"; im.src=it.img; im.alt=it.name; ph.appendChild(im); }
+  else ph.appendChild(el("div","noimg",
+    `<span>${it.emoji || (it.tags.includes("mountains")?"⛰️":it.tags.includes("sea")?"🌊":
+      it.tags.includes("kids")?"🎡":it.tags.includes("food")?"🍵":it.tags.includes("culture")?"🏛️":"🌿")}</span>
+     <b>${it.name}</b>`));
+
+  const bd = el("div","badges");
+  bd.appendChild(el("span","b time",fmtMin(it.min)+" в пути"));
+  if(it.tags.includes("abkhazia")) bd.appendChild(el("span","b abk","загранпоездка"));
+  ph.appendChild(bd);
+
+  const rb = el("div","ribbon");
+  const mkMark = (kind,cls,icon,title) => {
+    const b = el("button","mark "+cls,icon);
+    b.title = title; b.setAttribute("aria-pressed", !!st[kind][it.id]);
+    b.onclick = () => { st[kind][it.id] ? delete st[kind][it.id] : st[kind][it.id]=1; save(); render(); };
+    return b;
+  };
+  rb.appendChild(mkMark("want","want","★","Хотим поехать"));
+  rb.appendChild(mkMark("visited","vis","✓","Мы здесь были"));
+  ph.appendChild(rb);
+  c.appendChild(ph);
+
+  const b = el("div","body");
+  b.appendChild(el("h3",null,it.name));
+  b.appendChild(el("div","meta",
+    `<span>${it.area}</span><span>≈ ${it.km} км</span><span>на ${it.hours}</span><span>${it.price}</span>`));
+  b.appendChild(el("p","desc",it.desc));
+  if(it.tip) b.appendChild(el("p","tip","<b>Совет.</b> "+it.tip));
+  const tg = el("div","tags");
+  it.tags.forEach(t => TAGS[t] && tg.appendChild(el("span","tag",TAGS[t])));
+  b.appendChild(tg);
+
+  const ft = el("div","foot");
+  const sel = el("select");
+  sel.appendChild(new Option("День: —",""));
+  DAYS.forEach(([v,l]) => sel.appendChild(new Option(l,v)));
+  sel.value = st.day[it.id] || "";
+  sel.onchange = () => { sel.value ? st.day[it.id]=sel.value : delete st.day[it.id]; save(); render(); };
+  ft.appendChild(sel);
+  const a = el("a","maplink","Маршрут →");
+  a.href = "https://yandex.ru/maps/?text=" + encodeURIComponent(it.name + ", " + it.area);
+  a.target = "_blank"; a.rel="noopener";
+  ft.appendChild(a);
+  b.appendChild(ft);
+  c.appendChild(b);
+  return c;
+}
+
+/* ---- render ---- */
+function render(){
+  let list = DATA.filter(it => {
+    if(it.min > f.time) return false;
+    if(f.tags.size && !it.tags.some(t => f.tags.has(t))) return false;
+    if(f.status==="new" && st.visited[it.id]) return false;
+    if(f.status==="visited" && !st.visited[it.id]) return false;
+    if(f.status==="want" && !st.want[it.id]) return false;
+    if(f.status==="plan" && !st.day[it.id]) return false;
+    if(f.q && !(it.name+" "+it.area+" "+it.desc+" "+it.tags.map(t=>TAGS[t]||"").join(" ")).toLowerCase().includes(f.q)) return false;
+    return true;
+  });
+  list.sort(f.sort==="name" ? (a,b)=>a.name.localeCompare(b.name,"ru")
+    : f.sort==="min-desc" ? (a,b)=>b.min-a.min || a.name.localeCompare(b.name,"ru")
+    : (a,b)=>a.min-b.min || a.name.localeCompare(b.name,"ru"));
+
+  const g = document.getElementById("grid");
+  g.textContent = "";
+  list.forEach(it => g.appendChild(card(it)));
+  document.getElementById("count").textContent =
+    list.length ? `Показано ${list.length} из ${DATA.length}` : "Ничего не найдено — ослабьте фильтры";
+
+  const v = Object.keys(st.visited).length, w = Object.keys(st.want).length, p = Object.keys(st.day).length;
+  document.getElementById("s-total").textContent = DATA.length;
+  document.getElementById("s-visited").textContent = v;
+  document.getElementById("s-want").textContent = w;
+  document.getElementById("s-plan").textContent = p;
+  document.getElementById("bar").style.width = (v/DATA.length*100)+"%";
+
+  const dz = document.getElementById("days");
+  dz.textContent = "";
+  DAYS.forEach(([v2,l,dow]) => {
+    const d = el("div","day");
+    d.appendChild(el("h4",null,l));
+    d.appendChild(el("div","dow",dow));
+    const items = DATA.filter(it => st.day[it.id]===v2);
+    if(!items.length){ d.appendChild(el("div","empty","пока пусто")); }
+    else{
+      const ul = el("ul");
+      items.forEach(it => {
+        const li = el("li");
+        li.appendChild(el("span",null,`<b>${it.name}</b><em>${it.area} · ${fmtMin(it.min)} в пути · ${it.hours}</em>`));
+        const x = el("button",null,"✕"); x.title="Убрать из дня";
+        x.onclick = () => { delete st.day[it.id]; save(); render(); };
+        li.appendChild(x);
+        ul.appendChild(li);
+      });
+      d.appendChild(ul);
+    }
+    dz.appendChild(d);
+  });
+}
+
+/* ---- export / import / reset ---- */
+document.getElementById("export").onclick = () => {
+  const blob = new Blob([JSON.stringify(st,null,1)],{type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "sochi-2026-otmetki.json"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+document.getElementById("import").onclick = () => {
+  const inp = document.createElement("input"); inp.type="file"; inp.accept="application/json,.json";
+  inp.onchange = () => {
+    const fr = new FileReader();
+    fr.onload = () => {
+      try{
+        const d = JSON.parse(fr.result);
+        st.visited = Object.assign(st.visited, d.visited||{});
+        st.want    = Object.assign(st.want,    d.want||{});
+        st.day     = Object.assign(st.day,     d.day||{});
+        save(); render();
+      }catch(e){ alert("Не получилось прочитать файл"); }
+    };
+    fr.readAsText(inp.files[0]);
+  };
+  inp.click();
+};
+document.getElementById("reset").onclick = () => {
+  if(confirm("Сбросить все отметки и план?")){ st={visited:{},want:{},day:{}}; save(); render(); }
+};
+
+render();
+</script>
